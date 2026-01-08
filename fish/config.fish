@@ -161,3 +161,6 @@ function leetcode
     nvim "$filename"
 end
 
+
+# Added by Antigravity
+fish_add_path /Users/taylorberry/.antigravity/antigravity/bin
