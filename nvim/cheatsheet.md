@@ -39,6 +39,15 @@
     *   `Alt + Enter`: Toggle task status.
     *   `> Quote`: Create a quote block.
 
+## 🧠 Zettelkasten (Obsidian)
+*   `<Space>zn`: **New** Note (Timestamped).
+*   `<Space>zd`: **Daily** Note.
+*   `<Space>zf`: **Find** Note title.
+*   `<Space>zg`: **Grep** (Search text in notes).
+*   `[[`: Trigger **Link** autocompletion.
+*   `gf` / `<Enter>`: Follow link under cursor.
+*   **Guide**: See `ZETTELKASTEN_GUIDE.md` for full details.
+
 ## 📝 Editing
 *   **Comments**: `gcc` to comment a line, `gc` + motion (e.g., `gcip`) to comment a block.
 *   **Surround**: `ysiw"` to surround a word with quotes. `ds"` to delete quotes.

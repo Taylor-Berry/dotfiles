@@ -126,4 +126,39 @@ return {
       opts = {},
   },
 
+  -- 8. Auto Session
+  {
+    "rmagatti/auto-session",
+    lazy = false,
+    keys = {
+      -- Will use default mapping <leader>wr for restoration
+      { "<leader>wr", "<cmd>SessionRestore<cr>", desc = "Restore Session" },
+      { "<leader>ws", "<cmd>SessionSave<cr>", desc = "Save Session" },
+    },
+    opts = {
+      suppressed_dirs = { "~/", "~/Projects", "~/Downloads", "/" },
+    },
+  },
+
+  -- 9. LazyGit
+  {
+      "kdheepak/lazygit.nvim",
+      lazy = true,
+      cmd = {
+          "LazyGit",
+          "LazyGitConfig",
+          "LazyGitCurrentFile",
+          "LazyGitFilter",
+          "LazyGitFilterCurrentFile",
+      },
+      -- optional for floating window border decoration
+      dependencies = {
+          "nvim-lua/plenary.nvim",
+      },
+      -- setting the keybinding for LazyGit with 'keys' is recommended in
+      -- order to load the plugin when the command is run for the first time
+      keys = {
+          { "<leader>gg", "<cmd>LazyGit<cr>", desc = "LazyGit" },
+      },
+  },
 }
