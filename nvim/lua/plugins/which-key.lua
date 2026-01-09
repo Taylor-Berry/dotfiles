@@ -15,7 +15,7 @@ return {
         { "<leader>f", group = "file/find" },
         { "<leader>g", group = "git" },
         { "<leader>gh", group = "hunks" },
-        { "<leader>n", group = "neorg" },
+
         { "<leader>q", group = "quit/session" },
         { "<leader>s", group = "search" },
         { "<leader>sn", group = "noice" },

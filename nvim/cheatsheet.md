@@ -28,16 +28,7 @@
     *   `l`: Open fold.
     *   `<Space>space`: Toggle fold.
 
-## 📓 Doom Notes (Neorg)
-*   `<Space>nn`: **Create** New Note.
-*   `<Space>ni`: Open **Index**.
-*   `<Space>nl`: **Link** to a note.
-*   `<Space>nf`: **Find** a note.
-*   `<Space>nr`: Return to previous note.
-*   **Key Features**:
-    *   `- ( ) Task`: Create a task.
-    *   `Alt + Enter`: Toggle task status.
-    *   `> Quote`: Create a quote block.
+
 
 ## 🧠 Zettelkasten (Obsidian)
 *   `<Space>zn`: **New** Note (Timestamped).
