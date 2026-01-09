@@ -1,16 +1,35 @@
 return {
   -- Theme
+  -- Theme
   {
-    "catppuccin/nvim",
-    name = "catppuccin",
+    "scottmckendry/cyberdream.nvim",
+    lazy = false,
     priority = 1000,
     config = function()
-      require("catppuccin").setup({
-        flavour = "mocha", -- latte, frappe, macchiato, mocha
-        term_colors = true,
-      })
-      vim.cmd.colorscheme("catppuccin")
+        require("cyberdream").setup({
+            transparent = true,
+            italic_comments = true,
+            hide_fillchars = true,
+            borderless_telescope = true,
+            terminal_colors = true,
+        })
+        vim.cmd("colorscheme cyberdream")
     end,
+  },
+
+  -- Theme Picker (Telescope Integration)
+  {
+      "nvim-telescope/telescope.nvim",
+      optional = true,
+      keys = {
+        {
+          "<leader>th",
+          function()
+            require("telescope.builtin").colorscheme({ enable_preview = true })
+          end,
+          desc = "Theme Picker",
+        },
+      },
   },
 
   -- Icons

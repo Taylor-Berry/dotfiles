@@ -132,6 +132,7 @@ return {
                 end, 
                 desc = " Debug Project", icon = " ", key = "d" 
             },
+            { action = "Telescope colorscheme", desc = " Theme Picker", icon = " ", key = "t" }, -- Added Theme Picker
             { action = "CheatSheet", desc = " Cheatsheet", icon = " ", key = "?" },
             { action = "Lazy", desc = " Lazy", icon = "󰒲 ", key = "l" },
             { action = "qa", desc = " Quit", icon = " ", key = "q" },
